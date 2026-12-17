@@ -1,10 +1,10 @@
-# Don de Dieu Bahaya Arhusima
+# Don de Dieu Bahaya 
 
 Web designer, multimedia specialist and supply chain professional based in Nairobi, Kenya.
 
-I build websites for law firms and private dental clinics in Nairobi, produce multimedia content, and bring a logistics and supply chain background to every project. I hold a postgraduate diploma from Tshwane University of Technology and I am currently studying for an MBA.
+I build websites for businesses in Nairobi, produce multimedia content, and bring a logistics and supply chain background to every project. I hold a postgraduate diploma from Tshwane University of Technology and I am currently studying for an MBA.
 
-I run [Aparche Solutions](https://donsima.com), a web design company, and [Donsima](https://donsima.com), a technology company.
+I run a web design company [Donsima](https://donsima.com), a technology company.
 
 ## Languages
 
